@@ -1,0 +1,1 @@
+console.log("DarkCode carregado com sucesso!");
